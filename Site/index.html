@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Torres | Especializados em Pré-Moldados</title>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+html{scroll-behavior:smooth}
+body{background:#ffffff;color:#1f2937}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#ffffff;
+border-bottom:1px solid #e5e7eb;
+padding:18px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000
+}
+nav h2{
+color:#0a2a66;
+font-weight:800;
+letter-spacing:2px
+}
+nav ul{
+display:flex;
+gap:25px;
+list-style:none
+}
+nav ul li a{
+color:#0a2a66;
+text-decoration:none;
+font-weight:600;
+font-size:.95rem
+}
+nav ul li a:hover{color:#1e5eff}
+
+/* HERO */
+header{
+margin-top:80px;
+background:linear-gradient(135deg,#0a2a66,#1e5eff);
+color:white;
+padding:60px 40px;
+display:flex;
+align-items:center
+}
+header div{max-width:650px}
+header h1{
+font-size:4rem;
+letter-spacing:4px;
+font-weight:800
+}
+header h2{
+font-size:1.5rem;
+font-weight:400;
+margin-top:-10px;
+margin-bottom:30px;
+opacity:.95
+}
+header p{
+font-size:1.15rem;
+margin-bottom:35px
+}
+header a{
+background:#ffffff;
+color:#0a2a66;
+padding:16px 32px;
+border-radius:40px;
+font-weight:700;
+text-decoration:none;
+transition:.3s
+}
+header a:hover{
+background:#e6ecff
+}
+
+/* SECTIONS */
+section{padding:100px 40px}
+.container{max-width:1200px;margin:auto}
+section h2{
+text-align:center;
+font-size:2.5rem;
+color:#0a2a66;
+margin-bottom:60px
+}
+
+/* CARDS */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:35px
+}
+.card{
+background:#ffffff;
+border-radius:18px;
+padding:35px 30px;
+border:1px solid #e5e7eb;
+transition:.35s;
+cursor:pointer
+}
+.card:hover{
+transform:translateY(-12px);
+box-shadow:0 25px 50px rgba(30,94,255,.15)
+}
+.card i{
+font-size:42px;
+color:#1e5eff;
+margin-bottom:20px
+}
+.card h3{
+font-size:1.25rem;
+color:#0a2a66;
+margin-bottom:10px
+}
+.card p{
+font-size:.95rem;
+line-height:1.6;
+color:#4b5563
+}
+
+/* CONTATO */
+
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px
+}
+.contact a{
+display:flex;
+align-items:center;
+gap:10px;
+color:#1e5eff;
+font-weight:700;
+text-decoration:none;
+margin-bottom:20px
+}
+
+/* FOOTER */
+footer{
+background:#0a2a66;
+color:white;
+text-align:center;
+padding:30px
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+width:65px;
+height:65px;
+background:#25d366;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:34px;
+text-decoration:none;
+box-shadow:0 12px 30px rgba(0,0,0,.3);
+z-index:1000
+}
+
+@media(max-width:800px){
+nav ul{display:none}
+.contact{grid-template-columns:1fr}
+header h1{font-size:3rem}
+}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+  gap:30px;
+}
+
+.gallery-item{
+  position:relative;
+  overflow:hidden;
+  border-radius:18px;
+  background:#ffffff;
+  box-shadow:0 15px 35px rgba(0,0,0,0.12);
+  transition:transform .3s ease, box-shadow .3s ease;
+}
+
+.gallery-item:hover{
+  transform:translateY(-8px);
+  box-shadow:0 25px 45px rgba(0,0,0,0.18);
+}
+
+/* 🔑 PARTE MAIS IMPORTANTE */
+.gallery-item img{
+  width:100%;
+  height:260px;          /* ALTURA FIXA (todas iguais) */
+  object-fit:cover;      /* CORTA SEM DEFORMAR */
+  display:block;
+}
+.footer{
+  background: #0b2c6b;
+  color: #fff;
+  padding: 60px 20px 20px;
+}
+
+.footer-container{
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.footer-logo{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-footer{
+  width: 60px;
+  height: 60px;
+  background: #1e5eff;
+  color: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.footer-logo span{
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 26px;
+  letter-spacing: 2px;
+}
+
+.footer-box h4{
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer-box p{
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-box a{
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: opacity .3s;
+}
+
+.footer-box a:hover{
+  opacity: .7;
+}
+
+.footer-bottom{
+  border-top: 1px solid rgba(255,255,255,.2);
+  margin-top: 40px;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 13px;
+}
+.footer{
+  background: linear-gradient(135deg, #0b2c6b, #0f3c91);
+  color: #fff;
+  padding: 70px 20px 25px;
+}
+
+.footer-container{
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 45px;
+}
+
+.footer-logo{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-footer{
+  width: 65px;
+  height: 65px;
+  background: #1e5eff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.footer-logo span{
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.footer-box h4{
+  margin-bottom: 18px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-box p{
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-box a{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 12px;
+  font-size: 14px;
+  transition: transform .3s, opacity .3s;
+}
+
+.footer-box a:hover{
+  opacity: .8;
+  transform: translateX(5px);
+}
+
+.footer-social{
+  display: flex;
+  gap: 15px;
+}
+
+.social{
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: #fff;
+  transition: transform .3s, opacity .3s;
+}
+
+.social:hover{
+  transform: translateY(-5px);
+  opacity: .9;
+}
+
+.social.insta{ background: #E1306C; }
+.social.face{ background: #1877f2; }
+.social.whats{ background: #25d366; }
+
+.topo-btn{
+  background: #1e5eff;
+  padding: 10px 15px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.footer-bottom{
+  margin-top: 45px;
+  border-top: 1px solid rgba(255,255,255,.25);
+  padding-top: 18px;
+  text-align: center;
+  font-size: 13px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.banner-slider {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.banner-slider img {
+  width: 100%;
+  height: 320px;        /* pode ajustar */
+  object-fit: cover;
+  display: none;
+}
+
+.banner-slider img.active {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .banner-slider img {
+    height: 220px;
+  }
+}
+/* SLIDER GALERIA */
+.gallery-slider-wrapper{
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-slider{
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  padding: 10px 0;
+}
+
+.gallery-slider::-webkit-scrollbar{
+  display: none;
+}
+
+.gallery-item{
+  min-width: 320px;
+  flex-shrink: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.gallery-item img{
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+/* SETAS */
+.slider-btn{
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(10,42,102,.9);
+  color: #fff;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider-btn.left{ left: 10px; }
+.slider-btn.right{ right: 10px; }
+
+@media(max-width:768px){
+  .slider-btn{
+    width: 38px;
+    height: 38px;
+  }
+}
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+</style>
+</head>
+<script>
+function slideGallery(direction){
+  const slider = document.getElementById('gallerySlider');
+  const itemWidth = slider.querySelector('.gallery-item').offsetWidth + 30;
+  slider.scrollLeft += direction * itemWidth;
+}
+</script>
+
+<body id="topo">
+
+<nav>
+<h2>TORRES</h2>
+<ul>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#servicos">Serviços</a></li>
+<li><a href="#vantagens">Vantagens</a></li>
+<li><a href="https://wa.me/5531990618567" target="_blank">Contato</a>
+</li>
+</ul>
+</nav>
+
+<header>
+<div>
+<h1>TORRES</h1>
+<h2>Especializados em Pré-Moldados</h2>
+<h3>Fabricamos em todas as medidas</h3>
+<p>Soluções modernas, resistentes e eficientes para obras residenciais, comerciais e industriais.</p>
+<a href="https://wa.me/5531990618567" target="_blank">Solicitar Orçamento</a>
+</div>
+</header>
+<section id="galeria">
+  <div class="container">
+    <div class="gallery-slider-wrapper">
+
+  <button class="slider-btn left" onclick="slideGallery(-1)">
+    <i class="bi bi-chevron-left"></i>
+  </button>
+
+  <div class="gallery-slider" id="gallerySlider">
+
+    <div class="gallery-item">
+      <img src="img/obra1.jpg.avif" alt="Obra 1">
+    </div>
+
+    <div class="gallery-item">
+      <img src="img/obra2.jpg.jpg" alt="Obra 2">
+    </div>
+
+    <div class="gallery-item">
+      <img src="img/obra3.jpg.webp" alt="Obra 3">
+    </div>
+
+    <div class="gallery-item">
+      <img src="img/obra4.jpg.jpg" alt="Obra 4">
+    </div>
+
+    <div class="gallery-item">
+      <img src="img/obra5.jpg.jpg" alt="Obra 5">
+    </div>
+
+     <div class="gallery-item">
+      <img src="img/obra6.jpg.jpg" alt="Obra 5">
+    </div>
+
+     <div class="gallery-item">
+      <img src="img/obra7.jpg.jpg" alt="Obra 5">
+    </div>
+
+ <div class="gallery-item">
+      <img src="img/obra8.jpg.jpg" alt="Obra 5">
+    </div>
+  </div>
+
+  <button class="slider-btn right" onclick="slideGallery(1)">
+    <i class="bi bi-chevron-right"></i>
+  </button>
+
+</div>
+
+
+     
+
+
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+<div class="container">
+<h2>Quem Somos</h2>
+
+<p style="text-align:center;max-width:900px;margin:auto;color:#4b5563;font-size:1.05rem;line-height:1.8">
+A <strong>Torres</strong> é uma empresa especializada no desenvolvimento e execução de
+<strong>estruturas pré-moldadas em concreto</strong>, atuando com foco em qualidade,
+segurança e eficiência construtiva. Trabalhamos com soluções modernas que reduzem
+prazos, otimizam custos e garantem alto desempenho estrutural para obras residenciais,
+comerciais e industriais.
+<br><br>
+Nossa equipe é formada por profissionais qualificados, com experiência em todas as
+etapas do processo — desde o planejamento e fabricação até a montagem final na obra.
+Utilizamos tecnologia, controle rigoroso de qualidade e processos bem definidos para
+entregar estruturas duráveis, seguras e alinhadas às necessidades de cada cliente.
+<br><br>
+Na Torres, cada projeto é tratado de forma única. Nosso compromisso é oferecer soluções
+inteligentes em pré-moldados, aliando confiabilidade técnica, agilidade na execução e
+excelência no atendimento, contribuindo diretamente para o sucesso de cada obra.
+</p>
+
+</p>
+</div>
+</section>
+
+<section id="servicos">
+<div class="container">
+<h2>Serviços</h2>
+<div class="grid">
+
+<div class="card" onclick="window.open('https://wa.me/5531990618567')">
+<i class="bi bi-building"></i>
+<h3>Estruturas Pré-Moldadas</h3>
+<p>
+Executamos estruturas pré-moldadas com alto padrão técnico, garantindo rapidez na montagem,
+precisão dimensional e excelente desempenho estrutural. Nossas soluções atendem obras
+industriais, comerciais e logísticas, sempre com foco em segurança, durabilidade e economia.
+</p>
+
+</div>
+
+<div class="card" onclick="window.open('https://wa.me/5531990618567')">
+<i class="bi bi-truck"></i>
+<h3>Fabricação e Montagem</h3>
+<p>
+Executamos estruturas pré-moldadas com alto padrão técnico, garantindo rapidez na montagem,
+precisão dimensional e excelente desempenho estrutural. Nossas soluções atendem obras
+industriais, comerciais e logísticas, sempre com foco em segurança, durabilidade e economia.
+</p>
+
+</div>
+
+<div class="card" onclick="window.open('https://wa.me/5531990618567')">
+<i class="bi bi-tools"></i>
+<h3>Consultoria Técnica</h3>
+<p>
+Realizamos a execução de fundações e a montagem completa das estruturas pré-moldadas,
+seguindo rigorosamente as normas técnicas e prazos estabelecidos. Nossa equipe atua de forma
+integrada para garantir eficiência, qualidade construtiva e total confiabilidade na entrega.
+</p>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section id="vantagens">
+  <div class="container">
+    <h2>Vantagens do Pré-Moldado</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <i class="bi bi-lightning-charge"></i>
+       <h3>Rapidez na Execução</h3>
+<p>
+O sistema construtivo em pré-moldado permite uma execução significativamente mais rápida
+quando comparado aos métodos tradicionais. As peças são produzidas previamente em ambiente
+controlado e chegam prontas para montagem no canteiro de obras, reduzindo etapas, otimizando
+prazos e acelerando a entrega final do projeto.
+</p>
+
+.</p>
+      </div>
+
+      <div class="card">
+        <i class="bi bi-shield-check"></i>
+        <h3>Alto Padrão de Qualidade</h3>
+<p>
+A fabricação das estruturas pré-moldadas ocorre com controle rigoroso de qualidade,
+seguindo normas técnicas e padrões construtivos específicos. Esse processo garante maior
+precisão, resistência e uniformidade das peças, resultando em estruturas mais seguras,
+duráveis e confiáveis ao longo do tempo.
+</p>
+
+      </div>
+
+      <div class="card">
+        <i class="bi bi-cash-coin"></i>
+       <h3>Redução de Custos</h3>
+<p>
+A redução do tempo de obra, aliada à diminuição de desperdícios e à menor necessidade de
+mão de obra no canteiro, proporciona um controle financeiro mais eficiente. O sistema
+pré-moldado oferece excelente custo-benefício, mantendo qualidade estrutural e previsibilidade
+de investimento.
+</p>
+
+      </div>
+
+      <div class="card">
+        <i class="bi bi-recycle"></i>
+      <h3>Precisão e Padronização</h3>
+<p>
+As peças pré-moldadas são produzidas com alto nível de precisão dimensional, garantindo
+encaixes perfeitos e montagem eficiente. A padronização do processo construtivo contribui
+para um acabamento uniforme, maior controle técnico e redução de retrabalhos durante a obra.
+</p>
+
+      </div>
+
+      <div class="card">
+        <i class="bi bi-bricks"></i>
+      <h3>Flexibilidade de Projetos</h3>
+<p>
+O sistema pré-moldado permite grande flexibilidade no desenvolvimento dos projetos,
+possibilitando vãos amplos, layouts personalizados e adaptações futuras. Essa versatilidade
+atende com eficiência diferentes tipos de empreendimentos, como obras industriais,
+comerciais e logísticas.
+</p>
+
+      </div>
+
+      <div class="card">
+        <i class="bi bi-arrows-fullscreen"></i>
+      <h3>Sustentabilidade</h3>
+<p>
+A construção em pré-moldado contribui para práticas mais sustentáveis, reduzindo a geração
+de resíduos, otimizando o uso de materiais e minimizando impactos ambientais no canteiro de
+obras. Trata-se de uma solução moderna que alia eficiência construtiva à responsabilidade
+ambiental.
+</p>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+</div>
+</div>
+</section>
+
+<section id="contato">
+<div class="container"></div>
+<div>
+<a href="https://wa.me/5531984107669" target="_blank"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+</div>
+
+<div>
+</div>
+
+</div>
+</div>
+</section>
+
+<a class="whatsapp" href="https://wa.me/5531990618567" target="_blank">
+<i class="bi bi-whatsapp"></i>
+</a>
+
+<footer><footer class="footer">
+  <div class="footer-container">
+
+    <!-- LOGO -->
+    <div class="footer-logo">
+      <div class="logo-footer">T</div>
+      <span>TORRES</span>
+    </div>
+
+    <!-- ENDEREÇO -->
+    <div class="footer-box">
+      <p>
+        Rua Exemplo, número 17<br>
+        Campos dos Morais<br>
+        Conselheiro Lafaiete - MG
+      </p>
+    </div>
+
+    <!-- CONTATO -->
+    <div class="footer-box">
+      <h4><i class="fa-solid fa-phone"></i> Contato</h4>
+      <a href="https://wa.me/5531990618567" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+      </a>
+      <a href="tel:+5531990618567">
+        <i class="fa-solid fa-phone"></i> (31) 99061-8567
+      </a>
+    </div>
+
+
+
+ <a href="https://wa.me/5531990618567" target="_blank" class="social whats">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <link rel="stylesheet"
+href="https://use.fontawesome.com/releases/v6.5.1/css/all.css"
+crossorigin="anonymous">
+
+      </div>
+    </div>
+
+    <!-- VOLTAR AO TOPO -->
+    <div class="footer-box">
+      <h4><i class="fa-solid fa-arrow-up"></i> Navegação</h4>
+      <a href="#topo" class="topo-btn">
+        <i class="fa-solid fa-arrow-up"></i> Voltar ao topo
+      </a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Torres — Especializados em Pré Moldados
+  </div>
+</footer>
+
+
+  
+  </div>
+</footer>
+
+</footer>
+
+</body>
+</html>
